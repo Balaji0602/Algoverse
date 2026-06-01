@@ -4,7 +4,7 @@ import { motion, AnimatePresence } from 'framer-motion';
 import { useAppStore } from '../store/appStore';
 import { getPatternById } from '../data/patterns';
 import { getProblemsByPattern } from '../data/problems';
-import SlidingWindowVisualizer from '../components/visualizers/SlidingWindowVisualizer';
+import UniversalVisualizer from '../components/visualizers/UniversalVisualizer';
 import StepNarrator from '../components/visualizers/StepNarrator';
 import { useAnimationStore } from '../store/animationStore';
 import { useAppTheme } from '../theme';
@@ -287,7 +287,7 @@ const PatternDetail: React.FC<PatternDetailProps> = ({ patternId }) => {
               {pattern.hasVisualizer ? (
                 <Grid container spacing={3}>
                   <Grid size={{ xs: 12, xl: 9 }}>
-                    <SlidingWindowVisualizer />
+                    <UniversalVisualizer patternId={patternId} />
                   </Grid>
                   <Grid size={{ xs: 12, xl: 3 }}>
                     <StepNarrator steps={steps} />

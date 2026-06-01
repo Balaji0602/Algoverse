@@ -13,6 +13,8 @@ import Roadmap from './pages/Roadmap';
 import Achievements from './pages/Achievements';
 import Bookmarks from './pages/Bookmarks';
 import Settings from './pages/Settings';
+import Trainer from './pages/Trainer';
+import Interview from './pages/Interview';
 
 const App: React.FC = () => {
   const { currentPage } = useAppStore();
@@ -35,6 +37,8 @@ const App: React.FC = () => {
       case 'patterns': return <Patterns />;
       case 'problems': return <Problems />;
       case 'roadmap': return <Roadmap />;
+      case 'trainer': return <Trainer />;
+      case 'interview': return <Interview />;
       case 'achievements': return <Achievements />;
       case 'bookmarks': return <Bookmarks />;
       case 'settings': return <Settings />;

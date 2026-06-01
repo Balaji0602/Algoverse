@@ -12,6 +12,8 @@ import {
   ChevronLeft,
   ChevronRight,
   Zap,
+  Target,
+  Terminal,
 } from 'lucide-react';
 import { useAppStore } from '../../store/appStore';
 import { useAppTheme } from '../../theme';
@@ -28,6 +30,8 @@ const navItems: NavItem[] = [
   { id: 'patterns', label: 'Patterns', icon: <BookOpen size={20} /> },
   { id: 'problems', label: 'Problems', icon: <Code2 size={20} /> },
   { id: 'roadmap', label: 'Roadmap', icon: <Map size={20} /> },
+  { id: 'trainer', label: 'Pattern Trainer', icon: <Target size={20} /> },
+  { id: 'interview', label: 'Mock Interview', icon: <Terminal size={20} /> },
   { id: 'achievements', label: 'Achievements', icon: <Trophy size={20} /> },
   { id: 'bookmarks', label: 'Bookmarks', icon: <Bookmark size={20} /> },
 ];
